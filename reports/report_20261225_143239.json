@@ -1,0 +1,75 @@
+{
+  "report": {
+    "goal": "What is retrieval augmented generation? Find at least 3 sources.",
+    "claims": [
+      {
+        "id": 1,
+        "claim": "Retrieval-Augmented Generation (RAG) is the process of optimizing the output of a large language model so it references an authoritative knowledge base outside of its training data before generating a response.",
+        "source_url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+        "source_title": "What is RAG? - Retrieval-Augmented Generation AI Explained - AWS",
+        "evidence": "Retrieval-Augmented Generation (RAG) is the process of optimizing the output of a large language model, so it references an authoritative knowledge base"
+      },
+      {
+        "id": 2,
+        "claim": "RAG connects generative AI models with external knowledge bases, enabling chatbots and NLP tools to create more accurate domain-specific content without retraining.",
+        "source_url": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+        "source_title": "What is RAG (Retrieval Augmented Generation)? | IBM",
+        "evidence": "Retrieval augmented generation, or RAG, is an architecture for optimizing the performance of an artificial intelligence (AI) model by connecting it with external knowledge bases."
+      },
+      {
+        "id": 3,
+        "claim": "RAG is a hybrid AI framework that retrieves relevant documents at query time from external data sources and feeds them into the model as context to generate more accurate responses.",
+        "source_url": "https://www.databricks.com/blog/what-is-retrieval-augmented-generation",
+        "source_title": "What is Retrieval Augmented Generation (RAG)? | Databricks",
+        "evidence": "Retrieval augmented generation (RAG) is a hybrid AI framework that bolsters large language models (LLMs) by combining them with external, up-to-date data sources."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+        "title": "What is RAG? - Retrieval-Augmented Generation AI Explained - AWS"
+      },
+      {
+        "url": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+        "title": "What is RAG (Retrieval Augmented Generation)? | IBM"
+      },
+      {
+        "url": "https://www.databricks.com/blog/what-is-retrieval-augmented-generation",
+        "title": "What is Retrieval Augmented Generation (RAG)? | Databricks"
+      }
+    ],
+    "stop_reason": "sufficient_evidence"
+  },
+  "verification": [
+    {
+      "id": 1,
+      "claim": "Retrieval-Augmented Generation (RAG) is the process of optimizing the output of a large language model so it references an authoritative knowledge base outside of its training data before generating a response.",
+      "source_url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+      "overlap": 1.0,
+      "supported": true,
+      "source_found": true,
+      "method": "evidence",
+      "evidence_found": true
+    },
+    {
+      "id": 2,
+      "claim": "RAG connects generative AI models with external knowledge bases, enabling chatbots and NLP tools to create more accurate domain-specific content without retraining.",
+      "source_url": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+      "overlap": 1.0,
+      "supported": true,
+      "source_found": true,
+      "method": "evidence",
+      "evidence_found": true
+    },
+    {
+      "id": 3,
+      "claim": "RAG is a hybrid AI framework that retrieves relevant documents at query time from external data sources and feeds them into the model as context to generate more accurate responses.",
+      "source_url": "https://www.databricks.com/blog/what-is-retrieval-augmented-generation",
+      "overlap": 1.0,
+      "supported": true,
+      "source_found": true,
+      "method": "evidence",
+      "evidence_found": true
+    }
+  ]
+}

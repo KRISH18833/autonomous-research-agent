@@ -1,0 +1,66 @@
+{
+  "report": {
+    "goal": "",
+    "claims": [
+      {
+        "id": 1,
+        "claim": "Retrieval-augmented generation (RAG) is an AI architecture that optimizes large language model performance by connecting it to external, authoritative knowledge bases (such as proprietary organizational data or live internet feeds) without requiring expensive retraining or fine-tuning, thereby reducing hallucinations and overcoming knowledge cutoff limitations.",
+        "source_url": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+        "source_title": "What is RAG (Retrieval Augmented Generation)? | IBM"
+      },
+      {
+        "id": 2,
+        "claim": "RAG optimizes LLM outputs by referencing external, authoritative knowledge bases outside of training data before generating responses, providing source attribution and citations to improve user trust and mitigate issues like static cutoff dates and hallucinated responses.",
+        "source_url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+        "source_title": "What is RAG? - Retrieval-Augmented Generation AI Explained - AWS"
+      },
+      {
+        "id": 3,
+        "claim": "The term Retrieval-Augmented Generation (RAG) was introduced in a 2020 paper describing the combination of a parametric pre-trained language model with non-parametric external memory accessed via retrieval at inference time, injecting relevant contextual documents into the prompt to guide response generation and enable verifiable citations.",
+        "source_url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "source_title": "Retrieval-augmented generation - Wikipedia"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+        "title": "What is RAG (Retrieval Augmented Generation)? | IBM"
+      },
+      {
+        "url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+        "title": "What is RAG? - Retrieval-Augmented Generation AI Explained - AWS"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "title": "Retrieval-augmented generation - Wikipedia"
+      }
+    ],
+    "stop_reason": "sufficient_evidence"
+  },
+  "verification": [
+    {
+      "id": 1,
+      "claim": "Retrieval-augmented generation (RAG) is an AI architecture that optimizes large language model performance by connecting it to external, authoritative knowledge bases (such as proprietary organizational data or live internet feeds) without requiring expensive retraining or fine-tuning, thereby reducing hallucinations and overcoming knowledge cutoff limitations.",
+      "source_url": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+      "overlap": 0.7878787878787878,
+      "supported": true,
+      "source_found": true
+    },
+    {
+      "id": 2,
+      "claim": "RAG optimizes LLM outputs by referencing external, authoritative knowledge bases outside of training data before generating responses, providing source attribution and citations to improve user trust and mitigate issues like static cutoff dates and hallucinated responses.",
+      "source_url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+      "overlap": 0.5925925925925926,
+      "supported": false,
+      "source_found": true
+    },
+    {
+      "id": 3,
+      "claim": "The term Retrieval-Augmented Generation (RAG) was introduced in a 2020 paper describing the combination of a parametric pre-trained language model with non-parametric external memory accessed via retrieval at inference time, injecting relevant contextual documents into the prompt to guide response generation and enable verifiable citations.",
+      "source_url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+      "overlap": 0.7407407407407407,
+      "supported": true,
+      "source_found": true
+    }
+  ]
+}

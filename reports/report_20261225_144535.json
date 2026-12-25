@@ -1,0 +1,81 @@
+{
+  "report": {
+    "goal": "What is retrieval augmented generation? Find at least 3 sources.",
+    "claims": [
+      {
+        "id": 1,
+        "claim": "Retrieval-augmented generation (RAG) is an architecture that optimizes large language model (LLM) performance by connecting it to external knowledge bases or data sources outside of its training data.",
+        "source_url": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+        "source_title": "What is RAG (Retrieval Augmented Generation)? | IBM",
+        "evidence": "Retrieval augmented generation, or RAG, is an architecture for optimizing the performance of an artificial intelligence (AI) model by connecting it with external knowledge bases."
+      },
+      {
+        "id": 2,
+        "claim": "RAG allows LLMs to reference authoritative, external knowledge bases to generate accurate responses without requiring costly retraining or fine-tuning of the model.",
+        "source_url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+        "source_title": "What is RAG? - Retrieval-Augmented Generation AI Explained - AWS",
+        "evidence": "Retrieval-Augmented Generation (RAG) is the process of optimizing the output of a large language model, so it references an authoritative knowledge base outside of its training data sources before generating a response."
+      },
+      {
+        "id": 3,
+        "claim": "RAG helps reduce model hallucinations, provides access to up-to-date data past training cutoffs, and allows AI applications to leverage custom enterprise or domain-specific data.",
+        "source_url": "https://www.databricks.com/blog/what-is-retrieval-augmented-generation",
+        "source_title": "What is Retrieval Augmented Generation (RAG)? | Databricks",
+        "evidence": "Retrieval augmented generation is an AI pattern that improves large language model answers by first retrieving relevant documents from external data sources and then feeding that context into the model. RAG helps reduce hallucinations, keep responses up to date and tailor outputs"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+        "title": "What is RAG (Retrieval Augmented Generation)? | IBM"
+      },
+      {
+        "url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+        "title": "What is RAG? - Retrieval-Augmented Generation AI Explained - AWS"
+      },
+      {
+        "url": "https://www.databricks.com/blog/what-is-retrieval-augmented-generation",
+        "title": "What is Retrieval Augmented Generation (RAG)? | Databricks"
+      }
+    ],
+    "stop_reason": "sufficient_evidence"
+  },
+  "verification": [
+    {
+      "id": 1,
+      "claim": "Retrieval-augmented generation (RAG) is an architecture that optimizes large language model (LLM) performance by connecting it to external knowledge bases or data sources outside of its training data.",
+      "source_url": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+      "overlap": 1.0,
+      "supported": true,
+      "source_found": true,
+      "method": "evidence",
+      "evidence_found": true,
+      "coverage": 0.5882352941176471,
+      "covered": true
+    },
+    {
+      "id": 2,
+      "claim": "RAG allows LLMs to reference authoritative, external knowledge bases to generate accurate responses without requiring costly retraining or fine-tuning of the model.",
+      "source_url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+      "overlap": 1.0,
+      "supported": true,
+      "source_found": true,
+      "method": "evidence",
+      "evidence_found": true,
+      "coverage": 0.17647058823529413,
+      "covered": false
+    },
+    {
+      "id": 3,
+      "claim": "RAG helps reduce model hallucinations, provides access to up-to-date data past training cutoffs, and allows AI applications to leverage custom enterprise or domain-specific data.",
+      "source_url": "https://www.databricks.com/blog/what-is-retrieval-augmented-generation",
+      "overlap": 1.0,
+      "supported": true,
+      "source_found": true,
+      "method": "evidence",
+      "evidence_found": true,
+      "coverage": 0.3333333333333333,
+      "covered": false
+    }
+  ]
+}

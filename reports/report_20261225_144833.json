@@ -1,0 +1,81 @@
+{
+  "report": {
+    "goal": "What is retrieval augmented generation? Find at least 3 sources.",
+    "claims": [
+      {
+        "id": 1,
+        "claim": "Retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources.",
+        "source_url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "source_title": "Retrieval-augmented generation - Wikipedia",
+        "evidence": "Retrieval-augmented generation ( RAG ) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources."
+      },
+      {
+        "id": 2,
+        "claim": "Retrieval augmented generation, or RAG, is an architecture for optimizing the performance of an artificial intelligence (AI) model by connecting it with external knowledge bases.",
+        "source_url": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+        "source_title": "What is RAG (Retrieval Augmented Generation)? | IBM",
+        "evidence": "Retrieval augmented generation, or RAG, is an architecture for optimizing the performance of an artificial intelligence (AI) model by connecting it with external knowledge bases."
+      },
+      {
+        "id": 3,
+        "claim": "Retrieval-Augmented Generation (RAG) is the process of optimizing the output of a large language model, so it references an authoritative knowledge base outside of its training data sources before generating a response.",
+        "source_url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+        "source_title": "What is RAG? - Retrieval-Augmented Generation AI Explained - AWS",
+        "evidence": "Retrieval-Augmented Generation (RAG) is the process of optimizing the output of a large language model, so it references an authoritative knowledge base outside of its training data sources before generating a response."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "title": "Retrieval-augmented generation - Wikipedia"
+      },
+      {
+        "url": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+        "title": "What is RAG (Retrieval Augmented Generation)? | IBM"
+      },
+      {
+        "url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+        "title": "What is RAG? - Retrieval-Augmented Generation AI Explained - AWS"
+      }
+    ],
+    "stop_reason": "sufficient_evidence"
+  },
+  "verification": [
+    {
+      "id": 1,
+      "claim": "Retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources.",
+      "source_url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+      "overlap": 1.0,
+      "supported": true,
+      "source_found": true,
+      "method": "evidence",
+      "evidence_found": true,
+      "coverage": 1.0,
+      "covered": true
+    },
+    {
+      "id": 2,
+      "claim": "Retrieval augmented generation, or RAG, is an architecture for optimizing the performance of an artificial intelligence (AI) model by connecting it with external knowledge bases.",
+      "source_url": "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+      "overlap": 1.0,
+      "supported": true,
+      "source_found": true,
+      "method": "evidence",
+      "evidence_found": true,
+      "coverage": 1.0,
+      "covered": true
+    },
+    {
+      "id": 3,
+      "claim": "Retrieval-Augmented Generation (RAG) is the process of optimizing the output of a large language model, so it references an authoritative knowledge base outside of its training data sources before generating a response.",
+      "source_url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+      "overlap": 1.0,
+      "supported": true,
+      "source_found": true,
+      "method": "evidence",
+      "evidence_found": true,
+      "coverage": 1.0,
+      "covered": true
+    }
+  ]
+}
